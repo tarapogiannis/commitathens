@@ -1,6 +1,6 @@
 // Serves the app on this computer and lets ChatGPA answer with Antigravity (Gemini),
 // through the agy CLI you are already logged in to. No dependencies.
-//   node server.js   ->   http://localhost:8000
+//   node agy_server.js   ->   http://localhost:8000
 const http = require("http");
 const fs = require("fs");
 const os = require("os");
@@ -23,6 +23,7 @@ const FILES = {
   "app.js": "text/javascript",
   "portal.js": "text/javascript",
   "chat.js": "text/javascript",
+  "degree.js": "text/javascript",
   "image/campus.jpg": "image/jpeg",
 };
 
